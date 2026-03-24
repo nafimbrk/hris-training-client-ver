@@ -1,0 +1,1 @@
+php artisan make:migration add_instruktur_jabatan_to_training_attendances
